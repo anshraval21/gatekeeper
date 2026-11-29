@@ -4,7 +4,7 @@ CREATE TABLE organizations(
                     slug VARCHAR(100) NOT NULL,
                     status VARCHAR(20) NOT NULL,
                     created_at DATETIME(6) NOT NULL,
-                    update_at DATETIME(6) NOT NULL,
+                    updated_at DATETIME(6) NOT NULL,
                     deleted_at DATETIME(6),
                     CONSTRAINT pk_organization PRIMARY KEY (id),
                     CONSTRAINT uk_organization_name UNIQUE (name),

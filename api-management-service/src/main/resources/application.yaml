@@ -21,3 +21,8 @@ info:
   app:
     name: API Management Service
     description: Management service for users, routes and gateway policies
+
+security:
+  jwt:
+    expiration-seconds: 3600
+    secret: don-ko-pakdana-mushkil-nahi-namumkin-hai

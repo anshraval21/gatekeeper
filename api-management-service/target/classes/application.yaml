@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: api-management-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/gatekeeper_management
+    username: ansh
+    password: ansh2004
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8081
+
+info:
+  app:
+    name: API Management Service
+    description: Management service for users, routes and gateway policies
+
+security:
+  jwt:
+    expiration-seconds: 3600
+    secret: don-ko-pakdana-mushkil-nahi-namumkin-hai
